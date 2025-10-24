@@ -1,0 +1,5 @@
+name,age,gender
+Alice,25.0,F
+Bob,30.0,M
+Charlie,,M
+,40.0,F
